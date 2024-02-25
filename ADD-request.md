@@ -11,3 +11,5 @@ ADD request contains the following information:
 }
 ```
 This will add an object with the ID 1, at x=60, y=90 with the groups 1 and 9999.
+
+You can learn about object string on the [gddocs](https://wyliemaster.github.io/gddocs/#/resources/client/level-components/level-object?id=object-string) and for the updated version go on the [gd-info-explorer](https://flowvix.github.io/gd-info-explorer/)
