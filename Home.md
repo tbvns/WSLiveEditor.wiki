@@ -6,5 +6,5 @@ WSLiveEditor is a helpful tool for quick testing levels that are generated progr
   - [[ADD request|ADD-request]]
   - [[REMOVE request|REMOVE-request]]
 * Response
-  - to do 
+  - [[Response|Response]]
 
