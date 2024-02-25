@@ -47,7 +47,7 @@ public class WSClient extends WebSocketClient {
 ```
 then you can call
 ```java
-new WSClient(URI.create("ws://127.0.0.1:1313"), new ArrayList<String>).run();
+new WSClient(URI.create("ws://127.0.0.1:1313"), new ArrayList<String>()).run();
 ```
 This code will open a connection to the websocket server, then send a list of string as request.
 
