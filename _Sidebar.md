@@ -1,5 +1,6 @@
 [[How to use this mod|How-to-use-this-mod]]
-#### Request
+
+Request :
 - [[ADD request|ADD-request]]
 - [[REMOVE request|REMOVE-request]]
 #### Response
