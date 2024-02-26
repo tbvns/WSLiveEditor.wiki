@@ -2,7 +2,7 @@
 ADD request contains the following information:
 * The type of request (ADD)
 * The object to add (in object string)
-* Optional: The 'close' key (close the connection after sending the message)
+* Optional: The `close` key (close the connection after sending the message)
 
 #### Example of add request :
 ```json
